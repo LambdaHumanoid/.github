@@ -9,9 +9,7 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/LambdaHumanoid/openlambda">OpenLambda</a>
   &nbsp;·&nbsp;
-  <a href="#community">Community</a>
-  &nbsp;·&nbsp;
-  <a href="#join-us">Join Us</a>
+  <a href="#community">Community &amp; Join Us</a>
 </p>
 
 ---
@@ -30,29 +28,25 @@ We study how everyday human experience can become a scalable source of intellige
 
 ## Selected Work
 
-**λ₀ — Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation**  
+**[λ₀ — Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.18950)** · **ICLR 2027**  
 A whole-body vision–language–action policy that learns through egocentric interaction pretraining, aligned human mid-training, and robot post-training.
 
 **HumanVerse — Whole-body human experience at scale**  
 A 500-hour dataset pairing egocentric video with synchronized body and hand motion, built through robot-free capture in everyday environments.
 
+| Paper | Venue | Links |
+| :--- | :--- | :--- |
+| Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining | **ICLR 2027** | [Paper](https://arxiv.org/abs/2610.00438) |
+| EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation | **ICLR 2027** | [Paper](https://arxiv.org/abs/2609.37181) · [Project](https://lambdahumanoid.github.io/EgoHumanoid-V2/) |
+| EgoAlign: Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation | arXiv | [Paper](https://arxiv.org/abs/2609.38046) · [Project](https://lambdahumanoid.github.io/EgoAlign/) |
+
 [Explore the research →](https://lambdahumanoid.github.io/) · [Project repository →](https://github.com/LambdaHumanoid/openlambda)
 
-## Community
+<a id="community"></a>
+<a id="join-us"></a>
 
-<table>
-  <tr>
-    <td width="70%" valign="middle">
-      Join our WeChat community to discuss humanoid intelligence, human data, and λ₀.
-    </td>
-    <td width="30%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/LambdaHumanoid/.github/main/assets/wechat-community-qr.png" alt="Lambda0 微信交流群二维码" width="220">
-      <br>
-      <sub>微信扫码加入 Lambda0 交流群</sub>
-    </td>
-  </tr>
-</table>
+## Community & Join Us
 
-## Join Us
+For research discussions, collaborations, and opportunities, contact [allenchen.cyl@alibaba-inc.com](mailto:allenchen.cyl@alibaba-inc.com).
 
-We're actively looking for **Research Scientists, Engineers, and Interns** to work on humanoid foundation models, scalable learning from human experience, and whole-body robot control. Interested candidates, please send your resume to [allenchen.cyl@alibaba-inc.com](mailto:allenchen.cyl@alibaba-inc.com).
+We're hiring **Research Scientists, Engineers, and Interns** to work on humanoid foundation models, learning from human experience, and whole-body robot control. To apply, send your resume to the email above.
