@@ -28,17 +28,20 @@ We study how everyday human experience can become a scalable source of intellige
 
 ## Selected Work
 
-**[λ₀ — Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.18950)** · **ICLR 2027**  
+**[λ₀ — Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.18950)**  
 A whole-body vision–language–action policy that learns through egocentric interaction pretraining, aligned human mid-training, and robot post-training.
 
 **HumanVerse — Whole-body human experience at scale**  
 A 500-hour dataset pairing egocentric video with synchronized body and hand motion, built through robot-free capture in everyday environments.
 
-| Paper | Venue | Links |
-| :--- | :--- | :--- |
-| Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining | **ICLR 2027** | [Paper](https://arxiv.org/abs/2610.00438) |
-| EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation | **ICLR 2027** | [Paper](https://arxiv.org/abs/2609.37181) · [Project](https://lambdahumanoid.github.io/EgoHumanoid-V2/) |
-| EgoAlign: Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation | arXiv | [Paper](https://arxiv.org/abs/2609.38046) · [Project](https://lambdahumanoid.github.io/EgoAlign/) |
+**[Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining](https://arxiv.org/abs/2610.00438)** · **ICLR 2027**  
+Learning humanoid loco-manipulation through pretraining on egocentric whole-body human data.
+
+**[EgoHumanoid-V2 — Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation](https://arxiv.org/abs/2609.37181)** · **ICLR 2027**  
+Transferring coordinated whole-body skills from human demonstrations to humanoid loco-manipulation. [Project →](https://lambdahumanoid.github.io/EgoHumanoid-V2/)
+
+**[EgoAlign — Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation](https://arxiv.org/abs/2609.38046)**  
+Aligning human and humanoid motion for long-range loco-manipulation. [Project →](https://lambdahumanoid.github.io/EgoAlign/)
 
 [Explore the research →](https://lambdahumanoid.github.io/) · [Project repository →](https://github.com/LambdaHumanoid/openlambda)
 
