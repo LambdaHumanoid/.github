@@ -9,6 +9,8 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/LambdaHumanoid/openlambda">OpenLambda</a>
   &nbsp;·&nbsp;
+  <a href="#open-source-toolkit">Open-source Toolkit</a>
+  &nbsp;·&nbsp;
   <a href="#community">Community &amp; Join Us</a>
 </p>
 
@@ -28,22 +30,34 @@ We study how everyday human experience can become a scalable source of intellige
 
 ## Selected Work
 
-**[λ₀ — Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.18950)**  
+**λ₀ — Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation**  
 A whole-body vision–language–action policy that learns through egocentric interaction pretraining, aligned human mid-training, and robot post-training.
 
 **HumanVerse — Whole-body human experience at scale**  
 A 500-hour dataset pairing egocentric video with synchronized body and hand motion, built through robot-free capture in everyday environments.
 
-**[Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining](https://arxiv.org/abs/2610.00438)** · **ICLR 2027**  
-Learning humanoid loco-manipulation through pretraining on egocentric whole-body human data.
+**Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining** · **ICLR 2027**  
+Learning humanoid loco-manipulation through pretraining on egocentric whole-body human data. [Project →](https://github.com/LambdaHumanoid/openlambda)
 
-**[EgoHumanoid-V2 — Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation](https://arxiv.org/abs/2609.37181)** · **ICLR 2027**  
+**EgoHumanoid-V2 — Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation** · **ICLR 2027**  
 Transferring coordinated whole-body skills from human demonstrations to humanoid loco-manipulation. [Project →](https://lambdahumanoid.github.io/EgoHumanoid-V2/)
 
-**[EgoAlign — Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation](https://arxiv.org/abs/2609.38046)**  
+**EgoAlign — Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation**  
 Aligning human and humanoid motion for long-range loco-manipulation. [Project →](https://lambdahumanoid.github.io/EgoAlign/)
 
 [Explore the research →](https://lambdahumanoid.github.io/) · [Project repository →](https://github.com/LambdaHumanoid/openlambda)
+
+## Open-source Toolkit
+
+**[OnboardMimic](https://github.com/LambdaHumanoid/OnboardMimic) — Bring great controllers onboard**  
+Run SONIC on Unitree G1’s Jetson, with JetPack 5/6 deployment tools, desktop/mobile controls, PICO teleoperation, and recording and replay.
+
+**Awesome series**  
+Curated resources for robot learning, data collection, and agents:
+
+- **[Awesome-RUA](https://github.com/LambdaHumanoid/Awesome-RUA):** Robot-use agents, research, implementations, and benchmarks.
+- **[Awesome-UMI](https://github.com/LambdaHumanoid/Awesome-UMI):** Universal Manipulation Interface hardware, datasets, implementations, and collection tools.
+- **[Awesome Skydive Robotics](https://github.com/LambdaHumanoid/Awesome-skydive-robotics):** Projects and demos exploring computer use for robot control.
 
 <a id="community"></a>
 <a id="join-us"></a>
